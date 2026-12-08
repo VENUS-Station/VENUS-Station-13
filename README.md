@@ -4,16 +4,17 @@
 
 [![resentment](.github/images/badges/built-with-resentment.svg)](.github/images/comics/131-bug-free.png) [![technical debt](.github/images/badges/contains-technical-debt.svg)](.github/images/comics/106-tech-debt-modified.png) [![forinfinityandbyond](.github/images/badges/made-in-byond.gif)](https://www.reddit.com/r/SS13/comments/5oplxp/what_is_the_main_problem_with_byond_as_an_engine/dclbu1a)
 
-| Website                   | Link                                                                                                                                   |
-| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| Git / GitHub cheatsheet   | [https://www.notion.so/Git-GitHub-61bc81766b2e4c7d9a346db3078ce833](https://www.notion.so/Git-GitHub-61bc81766b2e4c7d9a346db3078ce833) |
-| Guide to Modularization   | [./modular_zzplurt/readme.md](./modular_zzplurt/readme.md)                                                                             |
-| Website                   | [https://wiki.bubberstation.org/index.php?title=Main_Page](https://wiki.bubberstation.org/index.php?title=Main_Page)                   |
-| Code                      | [https://github.com/VENUS-Station/V.E.N.U.S-tg](https://github.com/VENUS-Station/V.E.N.U.S-tg)                                         |
-| Wiki                      | [https://tgstation13.org/wiki/Main_Page](https://tgstation13.org/wiki/Main_Page)                                                       |
-| Codedocs                  | [https://skyrat-ss13.github.io/Skyrat-tg/](https://skyrat-ss13.github.io/Skyrat-tg/)                                                   |
-| V.E.N.U.S Station Discord | [https://discord.gg/kCuWJRdzb7](https://discord.gg/kCuWJRdzb7)                                                                         |
-| Coderbus Discord          | [https://discord.gg/Vh8TJp9](https://discord.gg/Vh8TJp9)                                                                               |
+| Website                     | Link                                                                                                                                   |
+| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Git / GitHub cheatsheet     | [https://www.notion.so/Git-GitHub-61bc81766b2e4c7d9a346db3078ce833](https://www.notion.so/Git-GitHub-61bc81766b2e4c7d9a346db3078ce833) |
+| Maintainer SOP              | [./modular_zubbers/maint-sop.md](./modular_zubbers/maint-sop.md)                                                                       |
+| Guide to Modularization     | [./modular_zzplurt/readme.md](./modular_zzplurt/readme.md)                                                                             |
+| Website                     | [https://wiki.bubberstation.org/index.php?title=Main_Page](https://wiki.bubberstation.org/index.php?title=Main_Page)                   |
+| Code                        | [https://github.com/VENUS-Station/V.E.N.U.S-tg](https://github.com/VENUS-Station/V.E.N.U.S-tg)                                         |
+| Wiki                        | [https://tgstation13.org/wiki/Main_Page](https://tgstation13.org/wiki/Main_Page)                                                       |
+| Codedocs                    | [https://skyrat-ss13.github.io/Skyrat-tg/](https://skyrat-ss13.github.io/Skyrat-tg/)                                                   |
+| V.E.N.U.S Station Discord   | [https://discord.gg/kCuWJRdzb7](https://discord.gg/kCuWJRdzb7)                                                                         |
+| Coderbus Discord            | [https://discord.gg/Vh8TJp9](https://discord.gg/Vh8TJp9)                                                                               |
 
 This is V.E.N.U.S Station's downstream fork of bubberstation, which is in turn a fork of TG (formerly skyrat).
 
@@ -26,14 +27,12 @@ As of our recent split from Skyrat, a lot of codedocs/modularization guides need
 ## Contribution Rules and Guidelines
 
 **1. Do Not Be A Dick**
-<<<<<<< HEAD
 
 - The V.E.N.U.S. main repository is run by and contributed by volunteers and hobbiests. Please be considerate with the people who help maintain our codebase. We reserve the right to permanently remove anyone who does not show both our contributors and maintainers common decency.
-- # V.E.N.U.S. does not operate a strict "goodboy" points system or have defined goals, and anyone is welcome to contribute to this project. That being said, the maintainers of this project are free to curate comments as seen fit to uphold a respectful environment.
+- V.E.N.U.S. does not operate a strict "goodboy" points system or have defined goals, and anyone is welcome to contribute to this project. That being said, the maintainers of this project are free to curate comments as seen fit to uphold a respectful environment.
 
-- The S.P.L.U.R.T. main repository is run by and contributed by volunteers and hobbiests. Please be considerate with the people who help maintain our codebase. We reserve the right to permanently remove anyone who does not show both our contributors and maintainers common decency.
+- The S.P.L.U.R.T. main repository is run by and contributed by volunteers and hobbyists. Please be considerate with the people who help maintain our codebase. We reserve the right to permanently remove anyone who does not show both our contributors and maintainers common decency.
 - S.P.L.U.R.T. does not operate a strict "goodboy" points system or have defined goals, and anyone is welcome to contribute to this project. That being said, the maintainers of this project are free to curate comments as seen fit to uphold a respectful environment.
-  > > > > > > > upstream/master
 
 **2. Modularization Standards Will be Upheld**
 
@@ -60,9 +59,35 @@ To forward any licensing concerns, please open an issue report or pull request. 
 
 ## Modularization and codedocs note
 
+### Modularization
+
+New modularized code should be put in the modular_zubbers folder. This is to keep our unique code seperate, easier to maintain, and helps future contributors find things. It is expected that you call into the override functions to reduce the amount of code we overwrite and edit from our upstream source.
+
+### Spriting
+
+For the sake of consistency, we typically ask that sprites be drawn such that it aligns with the look and feel of other sprites. We understand that some items may not be perfect and that's okay, but sprites ideally should do their best to match others for the sake of consistency.
+
+Also consider that when doing clothing sprites, teshari themselves use different sprites (requiring a bit more effort) as well as digitigrades legs. Otherwise, these sprites will either be entirely broken or look heavily off if not done properly.
+
+### Configuration
+
+Most of our [config files](https://github.com/Bubberstation/config/tree/master) are open source, and therefore can be edited (though you should have good reason to do so)
+
 ## Important note - TEST YOUR PULL REQUESTS
 
 You are responsible for the testing of your content. You should not mark a pull request ready for review until you have actually tested it. If you require a separate client for testing, you can use a guest account by logging out of BYOND and connecting to your test server.
+
+Testing your changes is super critical for multiple reasons.
+
+1. It makes sure your features/changes actually work.
+2. It helps reduce the chance that something else has broken
+3. Provides a first peek at the changes before its actually in the game
+
+This is why we require notes on testing, and in most instances, videos or screenshots to help support that.
+
+Test notes can be a step-by-step set of instructions. But for visual content, we require either screenshots of how something renders, a video of the content being interacted with/used, or a video with sound to show audio changes.
+
+Ideally, test notes are you providing people with confidence that your change works and has not interfered with other bits of code.
 
 ## DOWNLOADING
 
@@ -70,7 +95,6 @@ You are responsible for the testing of your content. You should not mark a pull 
 
 [Running on the server](.github/guides/RUNNING_A_SERVER.md)
 
-[Maps and Away Missions](.github/guides/MAPS_AND_AWAY_MISSIONS.md)
 [Maps and Away Missions](.github/guides/MAPS_AND_AWAY_MISSIONS.md)
 
 ## Compilation
@@ -91,6 +115,20 @@ For getting started (dev env, compilation) see the HackMD document [here](https:
 
 For overall design documentation see [HackMD](https://hackmd.io/@tgstation).
 
+## Code Reviews
+
+We do not expect everyone to be an amazing coder or get something to work on the first try. PR's that are not in draft and are marked ready for review are open for comment and feedback.
+
+PR's should not attempt to fix or modify multiple unrelated concepts at the same time. If you are unsure, ask a maintainer if your PR should be split up.
+
+With each PR, please include a relevant, clear and descriptive title that within one line describes what the PR is about.
+
+Please also fill out the auto-generated fields with relevant information such as why something is good for the game. ("Because" is not a valid reason)
+
+Include test notes and other testing related details as mentioned previously.
+
+Also for any player facing changes, please include a changelog with any relevant changelog types and items that were modified in the PR.
+
 ## LICENSE
 
 All code after [commit 333c566b88108de218d882840e61928a9b759d8f on 2014/12/31 at 4:38 PM PST](https://github.com/tgstation/tgstation/commit/333c566b88108de218d882840e61928a9b759d8f) is licensed under [GNU AGPL v3](https://www.gnu.org/licenses/agpl-3.0.html).
@@ -100,7 +138,6 @@ All code before [commit 333c566b88108de218d882840e61928a9b759d8f on 2014/12/31 a
 
 See LICENSE and GPLv3.txt for more details.
 
-The TGS DMAPI is licensed as a subproject under the MIT license.
 The TGS DMAPI is licensed as a subproject under the MIT license.
 
 See the footer of [code/\_\_DEFINES/tgs.dm](./code/__DEFINES/tgs.dm) and [code/modules/tgs/LICENSE](./code/modules/tgs/LICENSE) for the MIT license.

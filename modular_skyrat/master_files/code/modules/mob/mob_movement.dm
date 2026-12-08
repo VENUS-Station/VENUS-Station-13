@@ -3,7 +3,6 @@
 /mob/living/carbon/verb/army_crawl()
 	set name = "Army Crawl"
 	set category = "IC"
-
 	var/mob/living/carbon/crawler = src
 
 	if(HAS_TRAIT(crawler, TRAIT_PRONE))

@@ -252,13 +252,16 @@
 /datum/paintable_decal_category/plating
 	paintable_decal_type = /datum/paintable_decal/plating
 	category = "Plating Sidings"
+	// BUBBER EDIT BEGIN: decal overrides
+	// Ideally we shouldn't have to modify this but a tg genius hardcoded the colors.
 	possible_colors = list(
-		"Default" = "#949494",
+		"Default" = /obj/effect/turf_decal/siding/wideplating::color,
 		"White" = "#FFFFFF",
-		"Terracotta" = "#b84221",
-		"Dark" = "#36373a",
-		"Light" = "#e2e2e2",
+		"Terracotta" = /obj/effect/turf_decal/siding/wideplating/terracotta::color,
+		"Dark" = /obj/effect/turf_decal/siding/wideplating/dark::color,
+		"Light" = /obj/effect/turf_decal/siding/wideplating/light::color,
 	)
+	// BUBBER EDIT END
 
 /// Global list of all paintable decal categories singletons
 GLOBAL_LIST_INIT(paintable_decals, init_subtypes(/datum/paintable_decal_category))
@@ -366,6 +369,14 @@ GLOBAL_LIST_INIT(paintable_decals, init_subtypes(/datum/paintable_decal_category
 /datum/paintable_decal/trimline/corner
 	name = "Trimline Corner"
 	icon_state = "trimline_corner"
+
+/datum/paintable_decal/trimline/corner_long
+	name = "Trimline Corner Long"
+	icon_state = "trimline_corner_long"
+
+/datum/paintable_decal/trimline/corner_long_alternate
+	name = "Trimline Corner Long Alt"
+	icon_state = "trimline_corner_long_alt"
 
 /datum/paintable_decal/trimline/circle
 	name = "Trimline Circle"

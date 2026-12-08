@@ -8,21 +8,20 @@ $department_map: (
   'Science': var(--color-purple),
   'Service': var(--color-green),
   'Silicon': var(--color-pink),
+  'InternalAffairs': var(--color-olive), // SPLURT EDIT
 );
 
 .CrewManifest {
-  @each $department-name, $color-value in $department_map {
-    &--#{$department-name} {
+    &--Section {
       .Section {
         &__title {
-          border-color: $color-value;
+          border-color: var(--department-color);
         }
         &__titleText {
-          color: $color-value;
+          color: var(--department-color);
         }
       }
     }
-  }
 
   &__Cell {
     padding: var(--space-s) 0;

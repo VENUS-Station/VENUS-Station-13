@@ -9,43 +9,51 @@
 	access_view = ACCESS_WEAPONS
 	contains = list(/obj/item/gun/energy/laser/carbine)
 
-/datum/supply_pack/goody/miniegun_single
-	name = "Mini E-Gun Single-Pack"
-	desc = "Contains one mini e-gun, for when your Bridge Officer loses theirs to the clown."
-	cost = PAYCHECK_COMMAND * 5
-	access_view = ACCESS_WEAPONS
-	contains = list(/obj/item/gun/energy/e_gun/mini)
-
 /datum/supply_pack/goody/wt550_single
-	name = "WT-551 Autorifle Single-Pack"
-	desc = "An NT-security grade autorifle, it comes with excellent heating and poses no health-related risks for the user. Comes as a single-pack with one WT-551 locked and loaded."
+	name = "WT-550 Autorifle Single-Pack"
+	desc = "A surplus-grade autorifle, it comes with excellent heating and poses no health-related risks for the user. Comes as a single-pack with one WT-550 locked and loaded."
 	cost = PAYCHECK_COMMAND * 8 //Nvm these are stronger than lasers in most scenarios so let's get them a bit of an edge. Plus gun price variety looks better
 	access_view = ACCESS_WEAPONS
-	contains = list(/obj/item/gun/ballistic/automatic/wt550/security)
+	contains = list(/obj/item/gun/ballistic/automatic/wt550)
 
 /datum/supply_pack/goody/wt550_ammo
-	name = "WT-550/WT-551 Autorifle Magazine Single-Pack"
-	desc = "A single-pack magazine with lethal regular rounds for the WT-551."
+	name = "WT-550 Autorifle Magazine Single-Pack"
+	desc = "A single-pack magazine with lethal regular rounds for the WT-550."
 	cost = PAYCHECK_CREW * 5 //Scale it like all guns
 	contains = list(/obj/item/ammo_box/magazine/wt550m9 = 1)
 
 /datum/supply_pack/goody/nt_shotgun
 	name = "Nanotrasen Woodstock Shotgun"
-	desc = "A classic shotgun used by hunters, police and frontiersmen alike, now at an affordable price."
-	cost = PAYCHECK_COMMAND * 12 //Worse renoster, let's make it a tad cheaper
+	desc = "A classic shotgun used by hunters, police and frontiersmen alike, now at an affordable price. Accessories not included."
+	cost = PAYCHECK_COMMAND * 10
 	access_view = ACCESS_WEAPONS
-	contains = list(/obj/item/gun/ballistic/shotgun/riot, /obj/item/storage/pouch/ammo, /obj/item/storage/belt/bandolier, /obj/item/ammo_box/advanced/s12gauge/hunter)
+	contains = list(/obj/item/gun/ballistic/shotgun/riot)
 
 /datum/supply_pack/goody/renoster_shotgun
 	name = "Renoster Shotgun Single-Pack"
-	desc = "A common modern shotgun used by Terran Government Police."
-	contains = list(/obj/item/gun/ballistic/shotgun/riot/sol, /obj/item/storage/pouch/ammo, /obj/item/storage/belt/bandolier, /obj/item/ammo_box/advanced/s12gauge/rubber)
+	desc = "A common modern shotgun used by Terran Government Police. Accessories not included."
+	contains = list(/obj/item/gun/ballistic/shotgun/riot/sol)
 	access_view = ACCESS_WEAPONS
-	cost = PAYCHECK_COMMAND * 14 //I'd say it's at odds with the combat shotgun, sustain vs burst and such, but since ss13 favours burst I'll make it a tad cheaper.
+	cost = PAYCHECK_COMMAND * 18 //renosters are a straight upgrade vs. woodstocks, this needs to be significantly more expensive
+
+/datum/supply_pack/goody/renoster_shotgun_lesslethal
+	name = "Riot Renoster Shotgun Single-Pack"
+	desc = "A common modern shotgun used by Terran Government Police, modified to only fire less-lethal rounds. Accessories not included."
+	contains = list(/obj/item/gun/ballistic/shotgun/riot/sol/lesslethal)
+	access_view = ACCESS_WEAPONS
+	cost = PAYCHECK_COMMAND * 8 //Even cheaper because its only less lethal
 
 /datum/supply_pack/goody/double_barrel
-	cost = PAYCHECK_COMMAND * 10 //1400 is too much considering the combat shotgun is 1500 for 1
+	desc = "Lost your beloved bunny to a demonic invasion? Clown broke in and stole your beloved gun? Nanotrasen has you covered. Accessories not included."
+	cost = PAYCHECK_COMMAND * 7 //1400 is too much considering the combat shotgun is 1500 for 1
 	access_view = ACCESS_WEAPONS
+
+/datum/supply_pack/goody/shotgun_addons
+	name = "Shotgun Accessories Pack"
+	desc = "When we say 'accessories not included' about our shotguns, we're talking about these. Buy yours today!"
+	cost = PAYCHECK_COMMAND
+	contains = list(/obj/item/storage/pouch/ammo, /obj/item/storage/belt/bandolier, /obj/item/ammo_box/advanced/s12gauge/rubber)
+
 
 /datum/supply_pack/goody/plasma_marksman
 	name = "Gwiazda Plasma Sharpshooters Single-pack"
@@ -130,8 +138,8 @@
 
 /datum/supply_pack/goody/shotgun_revolver
 	name = "Bóbr 12 GA Revolver Single-Pack"
-	desc = "Contains 1 civilian-modified Bóbr revolver, chambered in 12 gauge. For when you really want the power of a shotgun in the palm of your hand. Comes with a box of beanbag shells."
-	contains = list(/obj/item/gun/ballistic/revolver/shotgun_revolver/civvie = 1,
+	desc = "Contains 1 Bóbr revolver, chambered in 12 gauge. For when you really want the power of a shotgun in the palm of your hand. Comes with a box of beanbag shells."
+	contains = list(/obj/item/gun/ballistic/revolver/shotgun_revolver = 1,
 	/obj/item/ammo_box/advanced/s12gauge/bean = 1)
 	access_view = ACCESS_WEAPONS
 	cost = PAYCHECK_COMMAND * 20
@@ -198,7 +206,7 @@
 	desc = "Contains one tacticool energy gun, for all your operator needs."
 	cost = PAYCHECK_COMMAND * 6
 	access_view = ACCESS_WEAPONS
-	contains = list(/obj/item/gun/energy/tacticool)
+	contains = list(/obj/item/gun/energy/e_gun/stun/tacticool)
 
 /datum/supply_pack/goody/seclite_implant
 	name = "Seclite Implant"
@@ -223,3 +231,57 @@
 	desc = "Donksoft's pop-up blaster is great for annoying coworkers. Pack contains one implant and a mini box of spare darts."
 	cost = PAYCHECK_CREW * 8
 	contains = list(/obj/item/organ/cyberimp/arm/toolkit/foamforce_implant, /obj/item/ammo_box/foambox/mini)
+
+/datum/supply_pack/goody/defender_revolver
+	name = "'Defender' Revolver Single-Pack"
+	desc = "Contains one 'Defender' revolver. Cheap and prone to the occasional misfire. Fires .38 rounds.'"
+	cost = PAYCHECK_COMMAND * 3
+	access_view = ACCESS_WEAPONS
+	contains = list(/obj/item/gun/ballistic/revolver/defender_revolver)
+
+/datum/supply_pack/goody/miecz
+	name = "Miecz Submachinegun Single-Pack"
+	desc = "Contains one Miecz Submachinegun, one of the newest guns to make it out of the PSC. Due to import fees and general rarity, this one's gonna be expensive. Contains two magazines, as well."
+	cost = PAYCHECK_COMMAND * 10*1.25
+	access_view = ACCESS_WEAPONS
+	contains = list(/obj/item/gun/ballistic/automatic/miecz, /obj/item/ammo_box/magazine/miecz, /obj/item/ammo_box/magazine/miecz)
+
+/datum/supply_pack/goody/mieczmag
+	name = "Miecz Submachinegun Magazine Goodie Pack"
+	desc = "Contains a single magazine for the Miecz Submachinegun."
+	cost = PAYCHECK_COMMAND * 1.5
+	contains = list(/obj/item/ammo_box/magazine/miecz)
+
+/datum/supply_pack/goody/security_bow
+	name = "Hardlight Bow Single-Pack"
+	desc = "Contains a hardlight bow capable of defeating armor, alongside a quiver with nonlethal arrows. Ask your blacksmith for lethal arrows."
+	cost = PAYCHECK_COMMAND * 5
+	access_view = ACCESS_WEAPONS
+	contains = list(/obj/item/gun/ballistic/bow/security, /obj/item/storage/bag/quiver/lesser/security)
+
+/datum/supply_pack/goody/russianammo
+	name = ".310 Ammo Box Single-Pack"
+	desc = "Contains a single pack of .310 rounds."
+	cost = PAYCHECK_COMMAND * 2.5
+	access_view = ACCESS_WEAPONS
+	contains = list(/obj/item/ammo_box/c310_cargo_box)
+
+/datum/supply_pack/goody/riflecrate
+	name = "Lanca Battle Rifle Single-Order"
+	desc = "Need some more reliable firepower than the standard Sakhno? Look no further than these bad boys. Featuring a more modern semi-automatic action, these bad babies will be sure to make anyone regret messing with you. Don't mind the fees..."
+	cost = 2500
+	contains = list(
+		/obj/item/gun/ballistic/automatic/lanca,
+		/obj/item/ammo_box/magazine/lanca,
+		/obj/item/ammo_box/magazine/lanca,
+	)
+	crate_type = /obj/structure/closet/crate/secure/weapon
+	crate_name = "Battle Rifle Crate"
+	access_view = ACCESS_WEAPONS
+
+/datum/supply_pack/goody/lancamag
+	name = "Lanca Magazine Single-Pack"
+	desc = "Contains a single Lanca rifle magazine"
+	cost = PAYCHECK_COMMAND * 1.5
+	contains = list(/obj/item/ammo_box/magazine/lanca)
+

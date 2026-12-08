@@ -64,14 +64,23 @@
 /datum/round_event_control/antagonist/New()
 	. = ..()
 	if(CONFIG_GET(flag/protect_roles_from_antagonist))
-		restricted_roles |= protected_roles
+		restricted_roles |= get_config_blacklisted_roles()
 	restricted_roles |= SSstation.antag_restricted_roles
 	restricted_roles |= SSstation.antag_protected_roles
 	if(CONFIG_GET(flag/protect_assistant_from_antagonist))
 		restricted_roles |= JOB_ASSISTANT
-	for(var/datum/job/iterating_job as anything in subtypesof(/datum/job))
-		if(initial(iterating_job.restricted_antagonists))
-			restricted_roles |= initial(iterating_job.title)
+
+/datum/round_event_control/antagonist/proc/get_config_blacklisted_roles()
+	SHOULD_NOT_OVERRIDE(TRUE)
+	var/list/blacklist = list()
+	for(var/datum/job/job as anything in SSjob.all_occupations)
+		var/is_protected = (job.job_flags & JOB_ANTAG_PROTECTED)
+		var/is_blacklisted = (job.job_flags & JOB_ANTAG_BLACKLISTED)
+		if(is_blacklisted || (CONFIG_GET(flag/protect_roles_from_antagonist) && is_protected))
+			blacklist |= job.title
+	if(CONFIG_GET(flag/protect_assistant_from_antagonist))
+		restricted_roles |= JOB_ASSISTANT
+	return blacklist
 
 /datum/round_event_control/antagonist/can_spawn_event(players_amt, allow_magic = FALSE, popchecks = TRUE)
 	. = ..()
@@ -94,7 +103,15 @@
 
 /datum/round_event_control/antagonist/proc/get_candidates()
 	var/round_started = SSticker.HasRoundStarted()
-	var/list/candidates = SSgamemode.get_candidates(antag_flag, pick_roundstart_players = !round_started, restricted_roles = restricted_roles, restricted_species = restricted_species)
+	if(HAS_TRAIT(SSstation, STATION_TRAIT_HEAD_ANTAG))
+		restricted_roles -= list(
+		JOB_HEAD_OF_PERSONNEL,
+		JOB_CHIEF_ENGINEER,
+		JOB_CHIEF_MEDICAL_OFFICER,
+		JOB_RESEARCH_DIRECTOR,
+		JOB_QUARTERMASTER,
+		)
+	var/list/candidates = SSgamemode.get_candidates(antag_flag, pick_roundstart_players = !round_started, restricted_roles = restricted_roles, restricted_species = restricted_species, ignore_antag_prefs = ignoring_antag_prefs(), ignore_be_antag = ignoring_be_antag())
 	return candidates
 
 /datum/round_event_control/antagonist/solo

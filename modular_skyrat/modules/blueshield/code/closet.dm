@@ -23,8 +23,9 @@
 	new /obj/item/clothing/glasses/hud/health/sunglasses(src)
 	new /obj/item/clothing/glasses/hud/security/sunglasses(src)
 	new /obj/item/clothing/glasses/sunglasses/chemical(src)
-	new /obj/item/clothing/glasses/hud/gun_permit/sunglasses(src)
+	new /obj/item/clothing/glasses/hud/security/sunglasses/guard/customs(src)
 
+/* SPLURT REMOVAL
 /obj/structure/closet/secure_closet/blueshield
 	name = "blueshield's locker"
 	icon_state = "bs"
@@ -34,16 +35,16 @@
 /obj/structure/closet/secure_closet/blueshield/New()
 	..()
 	new /obj/item/storage/briefcase/secure(src)
+	new /obj/item/clothing/glasses/hud/security/sunglasses/guard/blueshield(src)
 	new /obj/item/storage/belt/security/full(src)
 	new /obj/item/grenade/flashbang(src)
 	new /obj/item/assembly/flash/handheld(src)
 	new /obj/item/restraints/handcuffs(src)
-	new /obj/item/storage/medkit/tactical/blueshield(src)
-	//BUBBER EDIT - NT22-HCS-MP gun case, replaces the egun
-	//new /obj/item/gun/energy/e_gun(src)
+//	new /obj/item/storage/medkit/tactical/blueshield(src)
+//	new /obj/item/gun/energy/e_gun(src)
 	new /obj/item/storage/toolbox/guncase/skyrat/pistol/ntmp5/blueshield(src)
-	//BUBBER EDIT END
 	new /obj/item/storage/bag/garment/blueshield(src)
-	new /obj/item/mod/control/pre_equipped/blueshield(src)
+//	new /obj/item/mod/control/pre_equipped/blueshield(src)
 	new /obj/item/storage/box/glasseskit(src)
 	new /obj/item/storage/medkit/brute(src)
+*/

@@ -25,3 +25,4 @@
 	)
 	crate_name = "lizard goods crate"
 	order_flags = ORDER_CONTRABAND
+

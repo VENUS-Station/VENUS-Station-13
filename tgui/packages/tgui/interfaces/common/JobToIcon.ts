@@ -32,6 +32,7 @@ const BASEICONS = {
   'Cyber Police': 'qrcode',
   Cyborg: 'robot',
   'Security Cyborg': 'robot', //SPLURT ADDITION
+  'Internal Affairs Cyborg': 'robot', //SPLURT ADDITION
   Detective: 'user-secret',
   Explorer: 'user-astronaut', // VENUS ADDITION - IRIS PORT (Explorer Job)
   Geneticist: 'dna',

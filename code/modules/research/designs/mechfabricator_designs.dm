@@ -1215,7 +1215,6 @@
 // VENUS ADDITION START - Mining Cyborg PKA variants
 /datum/design/borg_upgrade_pka_railgun
 	name = "Mining Cyborg PKA: Railgun"
-	id = "borg_upgrade_pka_railgun"
 	build_type = MECHFAB
 	build_path = /obj/item/borg/upgrade/pka_variant/railgun
 	materials = list(
@@ -1230,7 +1229,6 @@
 
 /datum/design/borg_upgrade_pka_shotgun
 	name = "Mining Cyborg PKA: Shotgun"
-	id = "borg_upgrade_pka_shotgun"
 	build_type = MECHFAB
 	build_path = /obj/item/borg/upgrade/pka_variant/shotgun
 	materials = list(
@@ -1245,7 +1243,6 @@
 
 /datum/design/borg_upgrade_pka_shockwave
 	name = "Mining Cyborg PKA: Shockwave"
-	id = "borg_upgrade_pka_shockwave"
 	build_type = MECHFAB
 	build_path = /obj/item/borg/upgrade/pka_variant/shockwave
 	materials = list(
@@ -1260,7 +1257,6 @@
 
 /datum/design/borg_upgrade_pka_repeater
 	name = "Mining Cyborg PKA: Repeater"
-	id = "borg_upgrade_pka_repeater"
 	build_type = MECHFAB
 	build_path = /obj/item/borg/upgrade/pka_variant/repeater
 	materials = list(
@@ -1275,7 +1271,6 @@
 
 /datum/design/borg_upgrade_pka_pistol
 	name = "Mining Cyborg PKA: Pistol"
-	id = "borg_upgrade_pka_pistol"
 	build_type = MECHFAB
 	build_path = /obj/item/borg/upgrade/pka_variant/pistol
 	materials = list(
@@ -1290,7 +1285,6 @@
 
 /datum/design/borg_upgrade_pka_grenade
 	name = "Mining Cyborg PKA: Grenade Launcher"
-	id = "borg_upgrade_pka_grenade"
 	build_type = MECHFAB
 	build_path = /obj/item/borg/upgrade/pka_variant/grenade
 	materials = list(

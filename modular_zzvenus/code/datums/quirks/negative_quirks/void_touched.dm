@@ -8,7 +8,7 @@
 	lose_text = span_notice("The void's grasp loosens from your voice and form.")
 	medical_record_text = "Patient presents with total mutism and anomalous dermal refraction."
 	/// Type for the bodypart texture we add
-	var/bodypart_overlay_type = /datum/bodypart_overlay/texture/spacey
+	var/bodypart_texture_type = /datum/bodypart_texture/spacey
 	/// Color in which we paint the space texture
 	var/space_color = COLOR_WHITE
 
@@ -60,7 +60,7 @@
 /// Apply the space texture (mirrors voided trauma's logic)
 /datum/quirk/void_touched/proc/texture_limb(atom/source, obj/item/bodypart/limb)
 	SIGNAL_HANDLER
-	limb.add_bodypart_overlay(new bodypart_overlay_type(), update = FALSE)
+	limb.add_bodypart_texture(bodypart_texture_type, update = FALSE)
 	limb.add_color_override(space_color, LIMB_COLOR_VOIDWALKER_CURSE)
 	// Update draw_color so mutant overlays (genitals) can inherit it
 	limb.draw_color = space_color
@@ -74,9 +74,7 @@
 /// Remove the space texture
 /datum/quirk/void_touched/proc/untexture_limb(atom/source, obj/item/bodypart/limb)
 	SIGNAL_HANDLER
-	var/overlay = locate(bodypart_overlay_type) in limb.bodypart_overlays
-	if(overlay)
-		limb.remove_bodypart_overlay(overlay, update = FALSE)
+	limb.remove_bodypart_texture(bodypart_texture_type, update = FALSE)
 	limb.remove_color_override(LIMB_COLOR_VOIDWALKER_CURSE)
 	// Force mutant overlays (genitals) to re-inherit the color (now without our override)
 	for(var/datum/bodypart_overlay/mutant/mutant_overlay in limb.bodypart_overlays)

@@ -90,7 +90,6 @@
 // Departmental tape rolls (security)
 /datum/design/sec_tape
 	name = "Police Tape Roll"
-	id = "sec_tape"
 	build_type = PROTOLATHE
 	materials = list(/datum/material/plastic = SHEET_MATERIAL_AMOUNT)
 	build_path = /obj/item/taperoll/police

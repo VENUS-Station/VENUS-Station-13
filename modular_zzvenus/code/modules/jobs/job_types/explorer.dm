@@ -46,7 +46,7 @@
 	paycheck = PAYCHECK_CREW
 	paycheck_department = ACCOUNT_CAR
 
-	display_order = JOB_DISPLAY_ORDER_EXP_CORPS
+	display_order = JOB_DISPLAY_ORDER_EXP_CORPS //VENUS ADDITION - IRIS PORT (Explorer Job)
 	bounty_types = CIV_JOB_BASIC
 	departments_list = list(
 		/datum/job_department/cargo,

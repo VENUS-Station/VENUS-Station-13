@@ -5,19 +5,19 @@
 	RETURN_TYPE(/datum/blood_type)
 	if (!(mob_biotypes & MOB_ORGANIC))
 		if (mob_biotypes & MOB_ROBOTIC)
-			return get_blood_type(BLOOD_TYPE_OIL)
+			return get_blood_type(/datum/blood_type/oil)
 		return
 
 	if (mob_biotypes & MOB_SLIME)
-		return get_blood_type(BLOOD_TYPE_TOX)
+		return get_blood_type(/datum/blood_type/slime)
 	else if (mob_biotypes & MOB_PLANT)
-		return get_blood_type(BLOOD_TYPE_H2O)
+		return get_blood_type(/datum/blood_type/water)
 	else if (mob_biotypes & MOB_REPTILE)
-		return get_blood_type(BLOOD_TYPE_LIZARD)
+		return get_blood_type(/datum/blood_type/lizard)
 	else if (mob_biotypes & MOB_HUMANOID)
-		return get_blood_type(BLOOD_TYPE_O_PLUS)
+		return get_blood_type(/datum/blood_type/human/o_plus)
 
-	return get_blood_type(BLOOD_TYPE_ANIMAL)
+	return get_blood_type(/datum/blood_type/animal)
 
 /mob/living/proc/get_damage_blood_overlay()
 	// Calculate health percentage (0 to 1, where 0 = dead, 1 = full health)

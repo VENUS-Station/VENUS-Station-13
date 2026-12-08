@@ -142,7 +142,7 @@
 
 /datum/opposing_force/ui_assets(mob/user)
 	return list(
-		get_asset_datum(/datum/asset/spritesheet/antagonists),
+		get_asset_datum(/datum/asset/spritesheet_batched/antagonists),
 	)
 //VENUS ADDITION END
 /datum/opposing_force/ui_state(mob/user)

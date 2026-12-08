@@ -243,7 +243,10 @@
 	health = 15
 	melee_damage_lower = 3
 	melee_damage_upper = 6
-	can_be_held = FALSE
 	gold_core_spawnable = NO_SPAWN
 	ai_controller = /datum/ai_controller/basic_controller/giant_spider //Aggressive spider AI
+
+/mob/living/basic/spider/maintenance/hostile/Initialize(mapload)
+	. = ..()
+	RemoveElement(/datum/element/can_be_held) //VENUS: Hostile maintenance spiders cannot be picked up
 //VENUS ADDITION END

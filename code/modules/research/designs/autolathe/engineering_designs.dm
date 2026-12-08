@@ -135,7 +135,6 @@
 // Departmental tape rolls (engineering)
 /datum/design/eng_tape
 	name = "Engineering Tape Roll"
-	id = "eng_tape"
 	build_type = PROTOLATHE
 	materials = list(/datum/material/plastic = SHEET_MATERIAL_AMOUNT)
 	build_path = /obj/item/taperoll/engineering
@@ -147,7 +146,6 @@
 
 /datum/design/atmos_tape
 	name = "Atmospherics Tape Roll"
-	id = "atmos_tape"
 	build_type = PROTOLATHE
 	materials = list(/datum/material/plastic = SHEET_MATERIAL_AMOUNT)
 	build_path = /obj/item/taperoll/atmos

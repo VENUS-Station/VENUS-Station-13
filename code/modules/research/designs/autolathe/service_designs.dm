@@ -79,7 +79,6 @@
 // Departmental tape rolls (service)
 /datum/design/bureau_tape
 	name = "Red Tape Roll"
-	id = "bureau_tape"
 	build_type = PROTOLATHE
 	materials = list(/datum/material/plastic = SHEET_MATERIAL_AMOUNT)
 	build_path = /obj/item/taperoll/bureaucracy

@@ -16,7 +16,7 @@
 		ascarbon.balloon_alert(ascarbon, "restrained!")
 		return
 
-	passwindow_on(owner, type)
+	ADD_TRAIT(owner, TRAIT_PASSWINDOW, type)
 
 	//Need this to happen post timer but pre move. Otherwise touching glass will instantly strip ppl
 	owner.unequip_everything()
@@ -31,7 +31,7 @@
 	if(wumpee.fulltile)
 		try_move_adjacent(owner, dirToMove)
 
-	passwindow_off(owner, type)
+	REMOVE_TRAIT(owner, TRAIT_PASSWINDOW, type)
 
 /// Make the window get wibbly filters without parent proc making them passable
 /datum/component/glass_passer/holosynth/blomperize(obj/structure/structure)

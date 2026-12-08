@@ -56,8 +56,8 @@
 	. = ..()
 	var/mob/living/carbon/human/species_holder = target
 
-	species_holder.physiology.brute_mod *= HOLOSYNTH_BRUTEMULT
-	species_holder.physiology.burn_mod *= HOLOSYNTH_BURNMULT
+	MODIFY_PHYSIOLOGY(species_holder, BRUTE, HOLOSYNTH_BRUTEMULT)
+	MODIFY_PHYSIOLOGY(species_holder, BURN, HOLOSYNTH_BURNMULT)
 	species_holder.max_grab = GRAB_PASSIVE //you're like, only half solid yk
 
 	species_holder.AddComponent(/datum/component/glass_passer/holosynth, pass_time = 1 SECONDS, deform_glass = 0.5 SECONDS)
@@ -73,8 +73,8 @@
 /datum/species/synthetic/holosynth/on_species_loss(mob/living/carbon/target, datum/species/new_species, pref_load)
 	. = ..()
 	var/mob/living/carbon/human/species_holder = target
-	species_holder.physiology.brute_mod /= HOLOSYNTH_BRUTEMULT
-	species_holder.physiology.burn_mod /= HOLOSYNTH_BURNMULT
+	MODIFY_PHYSIOLOGY(species_holder, BRUTE, 1 / HOLOSYNTH_BRUTEMULT)
+	MODIFY_PHYSIOLOGY(species_holder, BURN, 1 / HOLOSYNTH_BURNMULT)
 	species_holder.max_grab = GRAB_KILL
 
 	var/comps_to_delete = list(

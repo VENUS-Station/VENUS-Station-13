@@ -1187,7 +1187,7 @@ CIGARETTE PACKETS ARE IN FANCY.DM
 		// We don't show vapour while passively vaping; only do a large vapour exhale on removal.
 		if(!QDELETED(src) && !QDELETED(user) && how_long_have_we_been_vapin >= 4 SECONDS && iscarbon(user) && iscarbon(loc))
 			var/mob/living/carbon/vaper = user
-			if(src == vaper.wear_mask && !vaper.incapacitated)
+			if(src == vaper.get_item_by_slot(ITEM_SLOT_MASK) && !vaper.incapacitated)
 				long_exhale(vaper)
 		how_long_have_we_been_vapin = 0 SECONDS
 		//VENUS ADDITION END
@@ -1223,7 +1223,7 @@ CIGARETTE PACKETS ARE IN FANCY.DM
 	//VENUS ADDITION START - Vape cloud on exhale
 	if(iscarbon(M))
 		var/mob/living/carbon/vaper = M
-		if(src == vaper.wear_mask)
+		if(src == vaper.get_item_by_slot(ITEM_SLOT_MASK))
 			how_long_have_we_been_vapin += seconds_per_tick * (1 SECONDS)
 	//VENUS ADDITION END
 	if(!reagents.total_volume)

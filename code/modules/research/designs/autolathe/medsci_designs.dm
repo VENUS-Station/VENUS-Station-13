@@ -58,7 +58,6 @@
 // Departmental tape rolls (med/science)
 /datum/design/med_tape
 	name = "Medical Tape Roll"
-	id = "med_tape"
 	build_type = PROTOLATHE
 	materials = list(/datum/material/plastic = SHEET_MATERIAL_AMOUNT)
 	build_path = /obj/item/taperoll/medical
@@ -70,7 +69,6 @@
 
 /datum/design/sci_tape
 	name = "Research Tape Roll"
-	id = "sci_tape"
 	build_type = PROTOLATHE
 	materials = list(/datum/material/plastic = SHEET_MATERIAL_AMOUNT)
 	build_path = /obj/item/taperoll/research

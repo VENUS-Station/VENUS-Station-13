@@ -465,15 +465,15 @@ GLOBAL_LIST_INIT(possible_player_lunchbox_drink_choice, list(
 	"Solzara Mushi Kombucha" = /obj/item/reagent_containers/cup/glass/bottle/mushi_kombucha,
 	"24-Volt Energy" = /obj/item/reagent_containers/cup/soda_cans/volt_energy,
 	"Two Time Rootbeer" = /obj/item/reagent_containers/cup/glass/bottle/rootbeer,
-	"LubriCola" = /obj/item/reagent_containers/cup/soda_cans/skyrat/lubricola,
-	"Welding Fizz" = /obj/item/reagent_containers/cup/soda_cans/skyrat/welding_fizz,
+	"LubriCola" = /obj/item/reagent_containers/cup/soda_cans/bubber/lubricola,
+	"Welding Fizz" = /obj/item/reagent_containers/cup/soda_cans/bubber/welding_fizz,
 	// "Orchard Green" = /obj/item/reagent_containers/cup/soda_cans/thc, We don't have this
-	"Gyárhajó 1023: Lemonade" = /obj/item/reagent_containers/cup/soda_cans/skyrat/lemonade,
-	"Gyárhajó 1506: Navy Rum" = /obj/item/reagent_containers/cup/soda_cans/skyrat/navy_rum,
-	"Gyárhajó 1023: Soda Water" = /obj/item/reagent_containers/cup/soda_cans/skyrat/soda_water_moth,
-	"Gyárhajó 1023: Ginger Beer" = /obj/item/reagent_containers/cup/soda_cans/skyrat/ginger_beer,
+	"Gyárhajó 1023: Lemonade" = /obj/item/reagent_containers/cup/soda_cans/bubber/lemonade,
+	"Gyárhajó 1506: Navy Rum" = /obj/item/reagent_containers/cup/soda_cans/bubber/navy_rum,
+	"Gyárhajó 1023: Soda Water" = /obj/item/reagent_containers/cup/soda_cans/bubber/soda_water_moth,
+	"Gyárhajó 1023: Ginger Beer" = /obj/item/reagent_containers/cup/soda_cans/bubber/ginger_beer,
 	"Mushroom Tea" = /obj/item/reagent_containers/cup/glass/waterbottle/tea/mushroom,
-	"Korta" = /obj/item/reagent_containers/cup/soda_cans/skyrat/kortara,
+	"Korta" = /obj/item/reagent_containers/cup/soda_cans/bubber/kortara,
 	"Astra Tea" = /obj/item/reagent_containers/cup/glass/waterbottle/tea/astra,
 	"Tea" = /obj/item/reagent_containers/cup/glass/waterbottle/tea,
 	"Strawberry Tea" = /obj/item/reagent_containers/cup/glass/waterbottle/tea/strawberry,
@@ -505,7 +505,7 @@ GLOBAL_LIST_INIT(possible_player_lunchbox_drink_choice, list(
 	"Shu-Kuoba Straight Shochu" = /obj/item/reagent_containers/cup/glass/bottle/shochu,
 	"Space Beer (Canned)" = /obj/item/reagent_containers/cup/soda_cans/beer,
 	"Rice Beer" = /obj/item/reagent_containers/cup/soda_cans/beer/rice,
-	"Silly Cone's Synthanol" = /obj/item/reagent_containers/cup/soda_cans/skyrat/synthanolcan,
+	"Silly Cone's Synthanol" = /obj/item/reagent_containers/cup/soda_cans/bubber/synthanolcan,
 ))
 
 /datum/preference/choiced/lunchbox_drink_choice/init_possible_values()

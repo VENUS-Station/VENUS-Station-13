@@ -83,10 +83,4 @@
 			message_admins("Moldies failed to spawn due to lack of available turfs.")
 			break
 
-/// Auto-fires the moldies event on round start (called from SSPersistence)
-/proc/spawn_moldies_on_start()
-	var/datum/round_event_control/mold/event_control = new
-	event_control.run_event(random = FALSE, admin_forced = TRUE)
-	log_game("VENUS EVENT: Auto-fired Moldies biohazard event on round start ([MOLDIES_SPAWN_COUNT] cores)")
-
 #undef MOLDIES_SPAWN_COUNT
